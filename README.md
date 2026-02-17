@@ -8,7 +8,7 @@
 ## Usage
 ```json
 "depencies": {
-  "@whiskeysockets/baileys": "github:angkasanotdev/OmAngkasa"
+  "@whiskeysockets/baileys": "github:ikhsan135/wa"
 }
 ```
 ## Import
